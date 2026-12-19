@@ -1,6 +1,6 @@
 ### Hi, I'm Navin (`n25tech`)
 
-Staff Engineer working on systems, security, and self-hosted tools.
+Staff Engineer working on systems and security.
 
 - **Projects Showcase:** [blog.n25tech.com/projects](https://blog.n25tech.com/projects)
 - **Blog:** [blog.n25tech.com](https://blog.n25tech.com/)
